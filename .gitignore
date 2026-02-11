@@ -1,0 +1,6 @@
+# Ignore user config
+.config/
+# Also ignore any local config file if placed in repo root
+config.json
+# Bytecode
+__pycache__/
